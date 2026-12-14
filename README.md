@@ -24,21 +24,21 @@ The public repository is an **independently rewritten demonstration**. It recrea
 ## Product gallery
 
 <p align="center">
-  <img src="screenshots/onboarding-gallery.webp" alt="Interactive Employee Onboarding gallery showing access, flow selection, tutorial and setup instructions" width="100%">
+  <img src="screenshots/live/device-selection.webp" alt="Interactive Employee Onboarding device selection for macOS and Windows" width="100%">
 </p>
 
 <table>
 <tr>
-<td width="50%" valign="top"><strong>Protected access</strong><br><br><img src="screenshots/onboarding-access.webp" alt="Password-protected onboarding demo access"></td>
-<td width="50%" valign="top"><strong>Adaptive device selection</strong><br><br><img src="screenshots/onboarding-device-selection.webp" alt="Onboarding device and flow selection"></td>
+<td width="50%" valign="top"><strong>Protected access</strong><br><br><img src="screenshots/live/access.webp" alt="Password-protected onboarding demo access"></td>
+<td width="50%" valign="top"><strong>Adaptive device selection</strong><br><br><img src="screenshots/live/device-selection.webp" alt="Onboarding device selection for macOS and Windows"></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><strong>Guided tutorial</strong><br><br><img src="screenshots/onboarding-tutorial.webp" alt="Onboarding guided tutorial overlay"></td>
-<td width="50%" valign="top"><strong>Example setup step</strong><br><br><img src="screenshots/onboarding-password-step.webp" alt="Example onboarding password setup instruction"></td>
+<td width="50%" valign="top"><strong>Guided tutorial</strong><br><br><img src="screenshots/live/tutorial.webp" alt="Guided onboarding tutorial and theme control"></td>
+<td width="50%" valign="top"><strong>Office selection</strong><br><br><img src="screenshots/live/office-selection.webp" alt="Selection of fictional demo office locations"></td>
 </tr>
 </table>
 
-The screenshots are generated from the public static preview in a clean browser environment. They show only fictional instructions, placeholder portals and synthetic demo content.
+These screenshots show the running local WordPress demo with fictional content and synthetic demo locations.
 
 ## Product experience
 
